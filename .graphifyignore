@@ -1,0 +1,16 @@
+# Graphify Free plan (25,000-node limit):
+# exclude docs, static assets, tests, fixtures, scripts and secondary apps.
+/docs/
+/assets/
+/tests/
+/scripts/
+/apps/site/
+/apps/ios/
+/apps/extension/
+/apps/mobile/
+
+# Tests and fixtures anywhere in the monorepo
+*.test.*
+*.spec.*
+**/__tests__/
+**/fixtures/
